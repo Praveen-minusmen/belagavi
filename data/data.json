@@ -1,0 +1,1509 @@
+{
+  "belagaviDivision": {
+    "tagline": {
+      "en": "Belagavi Division — Where Geography Breathes, History Speaks, and Culture Dances.",
+      "kn": "ಬೆಳಗಾವಿ ವಿಭಾಗ — ಭೂಗೋಳವು ಉಸಿರಾಡುವ, ಇತಿಹಾಸವು ಮಾತನಾಡುವ ಮತ್ತು ಸಂಸ್ಕೃತಿಯು ನೃತ್ಯ ಮಾಡುವ ಸ್ಥಳ."
+    },
+    "districts": [
+      {
+        "name": {
+          "en": "Belagavi",
+          "kn": "ಬೆಳಗಾವಿ"
+        },
+        "tagline": {
+          "en": "The soil that gave warriors and wisdom to the world.",
+          "kn": "ಯೋಧರು ಮತ್ತು ಜ್ಞಾನವನ್ನು ಜಗತ್ತಿಗೆ ನೀಡಿದ ಮಣ್ಣು."
+        },
+        "mainPhoto": "assets/images/belagavi-main.jpg",
+        "coordinates": {
+          "lat": 15.8497,
+          "lng": 74.4977
+        },
+        "geography": {
+          "en": "Located in Northern Karnataka; part of Western Ghats & Bayalu Seeme transition zone. Rivers: Malaprabha, Ghataprabha. Climate: Moderate; monsoon July–Sept; fertile black soil.",
+          "kn": "ಉತ್ತರ ಕರ್ನಾಟಕದಲ್ಲಿ ನೆಲೆಗೊಂಡಿದೆ; ಪಶ್ಚಿಮ ಘಟ್ಟಗಳು ಮತ್ತು ಬಯಲು ಸೀಮೆ ಪರಿವರ್ತನಾ ವಲಯದ ಭಾಗ. ನದಿಗಳು: ಮಲಪ್ರಭ, ಘಟಪ್ರಭ. ಹವಾಮಾನ: ಮಧ್ಯಮ; ಮಳೆಗಾಲ ಜುಲೈ-ಸೆಪ್ಟೆಂಬರ್; ಫಲವತ್ತಾದ ಕಪ್ಪು ಮಣ್ಣು."
+        },
+        "historicalPlaces": [
+          {
+            "name": {
+              "en": "Kittur Fort — Rani Chennamma's resistance",
+              "kn": "ಕಿತ್ತೂರು ಕೋಟೆ — ರಾಣಿ ಚೆನ್ನಮ್ಮನ ಪ್ರತಿರೋಧ"
+            },
+            "description": {
+              "en": "A historic fort known for the valiant queen Rani Chennamma's resistance against British rule.",
+              "kn": "ಬ್ರಿಟಿಷ್ ಆಳ್ವಿಕೆಯ ವಿರುದ್ಧ ಧೀರ ರಾಣಿ ಚೆನ್ನಮ್ಮನ ಪ್ರತಿರೋಧಕ್ಕೆ ಹೆಸರುವಾಸಿಯಾದ ಐತಿಹಾಸಿಕ ಕೋಟೆ."
+            },
+            "photo": "assets/images/kitturfort.jpg"
+          },
+          {
+            "name": {
+              "en": "Belagavi Fort — Chalukya & Maratha era",
+              "kn": "ಬೆಳಗಾವಿ ಕೋಟೆ — ಚಾಲುಕ್ಯ ಮತ್ತು ಮರಾಠಾ ಯುಗ"
+            },
+            "description": {
+              "en": "Historic fort from the Chalukya and Maratha periods.",
+              "kn": "ಚಾಲುಕ್ಯ ಮತ್ತು ಮರಾಠಾ ಕಾಲದಿಂದ ಐತಿಹಾಸಿಕ ಕೋಟೆ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Belgaum_Fort.jpg"
+          },
+          {
+            "name": {
+              "en": "Savdatti Yellamma Temple — pilgrimage & fairs",
+              "kn": "ಸವದತ್ತಿ ಯಲ್ಲಮ್ಮ ದೇವಾಲಯ — ಯಾತ್ರೆ ಮತ್ತು ಜಾತ್ರೆಗಳು"
+            },
+            "description": {
+              "en": "Famous pilgrimage site and temple known for its fairs and festivals.",
+              "kn": "ಅದರ ಜಾತ್ರೆಗಳು ಮತ್ತು ಉತ್ಸವಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾದ ಪ್ರಸಿದ್ಧ ಯಾತ್ರಾ ಸ್ಥಳ ಮತ್ತು ದೇವಾಲಯ."
+            },
+            "photo": "assets/images/savadatti yellamma temple.jpg"
+          }
+        ],
+        "cultureFestivals": [
+          {
+            "name": {
+              "en": "Folk arts: Veeragase, Dollu Kunitha, Suggi Kunita",
+              "kn": "ಲೋಕ ಕಲೆಗಳು: ವೀರಗಾಸೆ, ದೊಳ್ಳು ಕುಣಿತ, ಸುಗ್ಗಿ ಕುಣಿತ"
+            },
+            "description": {
+              "en": "Traditional folk arts including Veeragase, Dollu Kunitha, and Suggi Kunita.",
+              "kn": "ವೀರಗಾಸೆ, ದೊಳ್ಳು ಕುಣಿತ ಮತ್ತು ಸುಗ್ಗಿ ಕುಣಿತ ಸೇರಿದಂತೆ ಸಾಂಪ್ರದಾಯಿಕ ಲೋಕ ಕಲೆಗಳು."
+            },
+            "photo": "assets/images/veeragase.jpg"
+          },
+          {
+            "name": {
+              "en": "Festivals: Kittur Utsava, Ugadi, Deepavali",
+              "kn": "ಉತ್ಸವಗಳು: ಕಿತ್ತೂರು ಉತ್ಸವ, ಉಗಾದಿ, ದೀಪಾವಳಿ"
+            },
+            "description": {
+              "en": "Major festivals including Kittur Utsava, Ugadi, and Deepavali.",
+              "kn": "ಕಿತ್ತೂರು ಉತ್ಸವ, ಉಗಾದಿ ಮತ್ತು ದೀಪಾವಳಿ ಸೇರಿದಂತೆ ಪ್ರಮುಖ ಉತ್ಸವಗಳು."
+            },
+            "photo": "assets/images/kittur-utsav.avif"
+          }
+        ],
+        "folkDances": [
+          {
+            "name": {
+              "en": "Veeragase",
+              "kn": "ವೀರಗಾಸೆ"
+            },
+            "photo": "assets/images/veeragase.jpg"
+          },
+          {
+            "name": {
+              "en": "Suggi Kunita",
+              "kn": "ಸುಗ್ಗಿ ಕುಣಿತ"
+            },
+            "photo": "assets/images/suggi kunit.jpg"
+          },
+          {
+            "name": {
+              "en": "Siddi Dhamal",
+              "kn": "ಸಿದ್ಧಿ ಧಮಾಲ"
+            },
+            "photo": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=400&h=300&fit=crop"
+          }
+        ],
+        "food": [
+          {
+            "name": {
+              "en": "Belagavi Kunda",
+              "kn": "ಬೆಳಗಾವಿ ಕುಂದಾ"
+            },
+            "description": {
+              "en": "A sweet delicacy made from milk, sugar, and cardamom. Legend says it was created by accident when a sweet maker's milk got burnt, resulting in this iconic dessert.",
+              "kn": "ಹಾಲು, ಸಕ್ಕರೆ ಮತ್ತು ಏಲಕ್ಕಿಯಿಂದ ಮಾಡಿದ ಸಿಹಿ ಪದಾರ್ಥ. ಒಂದು ಸಿಹಿ ತಯಾರಕನ ಹಾಲು ಸುಟ್ಟುಹೋದಾಗ ಇದು ಆಕಸ್ಮಿಕವಾಗಿ ರಚಿಸಲ್ಪಟ್ಟಿತು ಎಂದು ದಂತಕಥೆ ಹೇಳುತ್ತದೆ."
+            },
+            "photo": "assets/images/kunda.jpg"
+          },
+          {
+            "name": {
+              "en": "Mandige",
+              "kn": "ಮಂಡಿಗೆ"
+            },
+            "description": {
+              "en": "Traditional sweet delicacy from Belagavi.",
+              "kn": "ಬೆಳಗಾವಿಯಿಂದ ಸಾಂಪ್ರದಾಯಿಕ ಸಿಹಿ ಪದಾರ್ಥ."
+            },
+            "photo": "assets/images/mandagi.jpg"
+          },
+          {
+            "name": {
+              "en": "Jolada Rotti",
+              "kn": "ಜೋಳದ ರೊಟ್ಟಿ"
+            },
+            "description": {
+              "en": "Traditional millet-based flatbread, staple of the region.",
+              "kn": "ಸಾಂಪ್ರದಾಯಿಕ ಜೋಳ ಆಧಾರಿತ ರೊಟ್ಟಿ, ಪ್ರದೇಶದ ಮುಖ್ಯ ಆಹಾರ."
+            },
+            "photo": "assets/images/jolad rotti.jpg"
+          }
+        ],
+        "notablePersonalities": [
+          {
+            "name": {
+              "en": "V. K. Gokak — Poet & scholar",
+              "kn": "ವಿ. ಕೆ. ಗೋಕಾಕ್ — ಕವಿ ಮತ್ತು ವಿದ್ವಾಂಸ"
+            },
+            "photo": "assets/images/v k gokak.jpg"
+          },
+          {
+            "name": {
+              "en": "Chandrashekhara Kambar — Poet & playwright",
+              "kn": "ಚಂದ್ರಶೇಖರ ಕಂಬಾರ — ಕವಿ ಮತ್ತು ನಾಟಕಕಾರ"
+            },
+            "photo": "assets/images/chandrashekhar kambar.webp"
+          }
+
+        ],
+        "agricultureEconomy": [
+          {
+            "name": {
+              "en": "Sugarcane",
+              "kn": "ಕಬ್ಬು"
+            },
+            "description": {
+              "en": "Belagavi is a major sugarcane producing region with numerous sugar factories.",
+              "kn": "ಬೆಳಗಾವಿ ಹಲವಾರು ಸಕ್ಕರೆ ಕಾರ್ಖಾನೆಗಳೊಂದಿಗೆ ಪ್ರಮುಖ ಕಬ್ಬು ಉತ್ಪಾದನಾ ಪ್ರದೇಶವಾಗಿದೆ."
+            },
+            "photo": "assets/images/sugarcane.jpg"
+          },
+          {
+            "name": {
+              "en": "Jowar",
+              "kn": "ಜೋಳ"
+            },
+            "description": {
+              "en": "Traditional millet crop widely cultivated in the region.",
+              "kn": "ಪ್ರದೇಶದಲ್ಲಿ ವ್ಯಾಪಕವಾಗಿ ಬೆಳೆಯಲಾಗುವ ಸಾಂಪ್ರದಾಯಿಕ ಜೋಳ ಬೆಳೆ."
+            },
+            "photo": "assets/images/jowar.jpg"
+          }
+        ],
+        "industries": [
+          {
+            "name": {
+              "en": "Krishna Sugar Factory",
+              "kn": "ಕೃಷ್ಣ ಸಕ್ಕರೆ ಕಾರ್ಖಾನೆ"
+            },
+            "description": {
+              "en": "One of the major sugar processing units in the region.",
+              "kn": "ಪ್ರದೇಶದ ಪ್ರಮುಖ ಸಕ್ಕರೆ ಸಂಸ್ಕರಣಾ ಘಟಕಗಳಲ್ಲಿ ಒಂದು."
+            },
+            "photo": "assets/images/krishna sugar factory.jpg"
+          }
+        ],
+        "naturalSanctuaries": [
+          {
+            "name": {
+              "en": "Bhimgad Sanctuary",
+              "kn": "ಭೀಮಗದ ಅಭಯಾರಣ್ಯ"
+            },
+            "description": {
+              "en": "A wildlife sanctuary known for its diverse flora and fauna, including tigers and various bird species.",
+              "kn": "ಬೆಕ್ಕುಗಳು ಮತ್ತು ವಿವಿಧ ಪಕ್ಷಿ ಜಾತಿಗಳನ್ನು ಒಳಗೊಂಡಂತೆ ವೈವಿಧ್ಯಮಯ ಸಸ್ಯ ಮತ್ತು ಪ್ರಾಣಿ ಸಂಪತ್ತಿಗೆ ಹೆಸರುವಾಸಿಯಾದ ವನ್ಯಜೀವಿ ಅಭಯಾರಣ್ಯ."
+            },
+            "photo": "assets/images/Bhimgad Sanctuary.jpg"
+          }
+        ],
+        "touristAttractions": [
+          {
+            "name": {
+              "en": "Belagavi Fort",
+              "kn": "ಬೆಳಗಾವಿ ಕೋಟೆ"
+            },
+            "description": {
+              "en": "Ancient fort built by the Rattas; contains Jain, Hindu & Muslim shrines.",
+              "kn": "ರಟ್ಟರುಗಳಿಂದ ನಿರ್ಮಿಸಿದ ಪ್ರಾಚೀನ ಕೋಟೆ; ಜೈನ, ಹಿಂದೂ ಮತ್ತು ಮುಸ್ಲಿಂ ದೇವಾಲಯಗಳನ್ನು ಒಳಗೊಂಡಿದೆ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Belgaum_Fort.jpg"
+          },
+          {
+            "name": {
+              "en": "Gokak Falls",
+              "kn": "ಗೋಕಾಕ್ ಜಲಪಾತ"
+            },
+            "description": {
+              "en": "Scenic waterfall on the Ghataprabha River, often called the Mini Niagara of Karnataka.",
+              "kn": "ಘಟಪ್ರಭಾ ನದಿಯ ಮೇಲೆ ಸುಂದರ ಜಲಪಾತ, ಸಾಮಾನ್ಯವಾಗಿ ಕರ್ನಾಟಕದ ಮಿನಿ ನಯಾಗರಾ ಎಂದು ಕರೆಯಲ್ಪಡುತ್ತದೆ."
+            },
+            "photo": "assets/images/gokak falls.jpg"
+          },
+          {
+            "name": {
+              "en": "Yellamma Temple, Saundatti",
+              "kn": "ಯಲ್ಲಮ್ಮ ದೇವಾಲಯ, ಸವದತ್ತಿ"
+            },
+            "description": {
+              "en": "Sacred temple dedicated to Goddess Renuka Yellamma; major pilgrimage site.",
+              "kn": "ದೇವಿ ರೇಣುಕಾ ಯಲ್ಲಮ್ಮಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ದೇವಾಲಯ; ಪ್ರಮುಖ ಯಾತ್ರಾ ಸ್ಥಳ."
+            },
+            "photo": "assets/images/savadatti yellamma temple.jpg"
+          },
+          {
+            "name": {
+              "en": "Jamboti Hills",
+              "kn": "ಜಂಬೋಟಿ ಬೆಟ್ಟಗಳು"
+            },
+            "description": {
+              "en": "Beautiful range in Western Ghats rich in flora and fauna.",
+              "kn": "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಲ್ಲಿನ ಸುಂದರ ವ್ಯಾಪ್ತಿ, ಸಸ್ಯ ಮತ್ತು ಪ್ರಾಣಿ ಸಂಪತ್ತಿನಿಂದ ಸಮೃದ್ಧವಾಗಿದೆ."
+            },
+            "photo": "assets/images/jomboti hills.jpg"
+          },
+          {
+            "name": {
+              "en": "Kittur Fort",
+              "kn": "ಕಿತ್ತೂರು ಕೋಟೆ"
+            },
+            "description": {
+              "en": "Historic fort where Rani Chennamma led a rebellion against the British in 1824.",
+              "kn": "ಐತಿಹಾಸಿಕ ಕೋಟೆ, ಅಲ್ಲಿ ರಾಣಿ ಚೆನ್ನಮ್ಮ 1824 ರಲ್ಲಿ ಬ್ರಿಟಿಷರ ವಿರುದ್ಧ ದಂಗೆಯನ್ನು ನಡೆಸಿದರು."
+            },
+            "photo": "assets/images/kitturfort.jpg"
+          },
+          {
+            "name": {
+              "en": "Bhimgad Wildlife Sanctuary",
+              "kn": "ಭೀಮಗದ ವನ್ಯಜೀವಿ ಅಭಯಾರಣ್ಯ"
+            },
+            "description": {
+              "en": "Dense forest reserve known for bats and biodiversity.",
+              "kn": "ಬೆಟ್ಟುಗಳು ಮತ್ತು ಜೀವವೈವಿಧ್ಯಕ್ಕೆ ಹೆಸರುವಾಸಿಯಾದ ದಟ್ಟ ಕಾಡು ಮೀಸಲು."
+            },
+            "photo": "assets/images/Bhimgad Sanctuary.jpg"
+          },
+          {
+            "name": {
+              "en": "Suvarna Soudha",
+              "kn": "ಸುವರ್ಣ ಸೌಧ"
+            },
+            "description": {
+              "en": "Iconic state legislative building symbolizing modern Belagavi.",
+              "kn": "ಆಧುನಿಕ ಬೆಳಗಾವಿಯನ್ನು ಸಂಕೇತಿಸುವ ಐಕಾನಿಕ್ ರಾಜ್ಯ ಶಾಸಕಾಂಗ ಕಟ್ಟಡ."
+            },
+            "photo": "assets/images/suvarna soudha belagavi.jpg"
+          },
+          {
+            "name": {
+              "en": "Godachinamalki Waterfalls",
+              "kn": "ಗೊಡಚಿನಮಲ್ಕಿ ಜಲಪಾತ"
+            },
+            "description": {
+              "en": "Beautiful waterfall in Gokak region, a popular tourist destination.",
+              "kn": "ಗೋಕಾಕ್ ಪ್ರದೇಶದಲ್ಲಿ ಸುಂದರ ಜಲಪಾತ, ಜನಪ್ರಿಯ ಪ್ರವಾಸಿ ಸ್ಥಳ."
+            },
+            "photo": "assets/images/godachanamalki falls.jpg"
+          }
+        ],
+        "notablePeople": [
+          {
+            "name": {
+              "en": "Chennaveera Kanavi — Poet",
+              "kn": "ಚೆನ್ನವೀರ ಕಣವಿ — ಕವಿ"
+            },
+            "description": {
+              "en": "Eminent Kannada poet from Haveri, prominent in Belagavi division literary heritage.",
+              "kn": "ಹಾವೇರಿಯಿಂದ ಬಂದ ಪ್ರಸಿದ್ಧ ಕನ್ನಡ ಕವಿ, ಬೆಳಗಾವಿ ವಿಭಾಗದ ಸಾಹಿತ್ಯಿಕ ಪರಂಪರೆಯಲ್ಲಿ ಪ್ರಮುಖ."
+            }
+          }
+        ],
+        "cultureFestivals": [
+          {
+            "name": {
+              "en": "Folk arts: Veeragase, Dollu Kunitha, Suggi Kunita",
+              "kn": "ಲೋಕ ಕಲೆಗಳು: ವೀರಗಾಸೆ, ದೊಳ್ಳು ಕುಣಿತ, ಸುಗ್ಗಿ ಕುಣಿತ"
+            },
+            "description": {
+              "en": "Traditional folk arts including Veeragase, Dollu Kunitha, and Suggi Kunita.",
+              "kn": "ವೀರಗಾಸೆ, ದೊಳ್ಳು ಕುಣಿತ ಮತ್ತು ಸುಗ್ಗಿ ಕುಣಿತ ಸೇರಿದಂತೆ ಸಾಂಪ್ರದಾಯಿಕ ಲೋಕ ಕಲೆಗಳು."
+            },
+            "photo": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=300&fit=crop"
+          },
+          {
+            "name": {
+              "en": "Kittur Utsava — Historic festival of Rani Chennamma",
+              "kn": "ಕಿತ್ತೂರು ಉತ್ಸವ — ರಾಣಿ ಚೆನ್ನಮ್ಮನ ಐತಿಹಾಸಿಕ ಉತ್ಸವ"
+            },
+            "description": {
+              "en": "Historic festival celebrating Rani Chennamma's legacy and resistance.",
+              "kn": "ರಾಣಿ ಚೆನ್ನಮ್ಮನ ಪರಂಪರೆ ಮತ್ತು ಪ್ರತಿರೋಧವನ್ನು ಆಚರಿಸುವ ಐತಿಹಾಸಿಕ ಉತ್ಸವ."
+            },
+            "photo": "assets/images/Karavali Utsav.jpg"
+          }
+        ],
+        "folkDances": [
+          {
+            "name": {
+              "en": "Veeragase",
+              "kn": "ವೀರಗಾಸೆ"
+            },
+            "photo": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&h=300&fit=crop"
+          },
+          {
+            "name": {
+              "en": "Dollu Kunitha",
+              "kn": "ಡೊಳ್ಳು ಕುಣಿತ"
+            },
+            "photo": "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=400&h=300&fit=crop"
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Dharwad",
+          "kn": "ಧಾರವಾಡ"
+        },
+        "mainPhoto": "assets/images/dharwad -main.jpg",
+        "coordinates": {
+          "lat": 15.4589,
+          "lng": 75.0078
+        },
+        "geography": {
+          "en": "Dharwad is situated in the northwestern part of Karnataka, known as the 'Oxford of Karnataka' due to its educational institutions. The city lies at an elevation of about 750 meters above sea level and covers an area of approximately 4,265 square kilometers. It's characterized by its pleasant climate and red soil.",
+          "kn": "ಧಾರವಾಡವು ಕರ್ನಾಟಕದ ವಾಯುವ್ಯ ಭಾಗದಲ್ಲಿ ನೆಲೆಗೊಂಡಿದೆ, ಅದರ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳಿಂದಾಗಿ 'ಕರ್ನಾಟಕದ ಆಕ್ಸ್ಫರ್ಡ್' ಎಂದು ಕರೆಯಲ್ಪಡುತ್ತದೆ. ನಗರವು ಸಮುದ್ರ ಮಟ್ಟದಿಂದ ಸುಮಾರು 750 ಮೀಟರ್ ಎತ್ತರದಲ್ಲಿದೆ ಮತ್ತು ಸುಮಾರು 4,265 ಚದರ ಕಿಲೋಮೀಟರ್ ಪ್ರದೇಶವನ್ನು ಒಳಗೊಂಡಿದೆ. ಇದು ಅದರ ಆಹ್ಲಾದಕರ ಹವಾಮಾನ ಮತ್ತು ಕೆಂಪು ಮಣ್ಣಿನಿಂದ ನಿರೂಪಿಸಲ್ಪಟ್ಟಿದೆ."
+        },
+        "historicalPlaces": [
+          {
+            "name": {
+              "en": "Dharwad Fort",
+              "kn": "ಧಾರವಾಡ ಕೋಟೆ"
+            },
+            "description": {
+              "en": "Ancient fort with historical significance dating back to the 14th century.",
+              "kn": "14ನೇ ಶತಮಾನಕ್ಕೆ ಹಿಂದಿನ ಐತಿಹಾಸಿಕ ಮಹತ್ವದ ಪ್ರಾಚೀನ ಕೋಟೆ."
+            },
+            "photo": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=300&fit=crop"
+          }
+        ],
+        "cultureFestivals": [],
+        "food": [
+          {
+            "name": {
+              "en": "Dharwad Peda",
+              "kn": "ಧಾರವಾಡ ಪೇಡಾ"
+            },
+            "description": {
+              "en": "Famous sweet delicacy from Dharwad, made from milk and sugar.",
+              "kn": "ಹಾಲು ಮತ್ತು ಸಕ್ಕರೆಯಿಂದ ಮಾಡಿದ ಧಾರವಾಡದ ಪ್ರಸಿದ್ಧ ಸಿಹಿ ಪದಾರ್ಥ."
+            },
+            "photo": "assets/images/Dharwad Peda.jpg"
+          }
+        ],
+        "notablePeople": [
+          {
+            "name": {
+              "en": "D.R. Bendre",
+              "kn": "ಡಿ.ಆರ್. ಬೇಂದ್ರೆ"
+            },
+            "description": {
+              "en": "Renowned Kannada poet and Jnanpith awardee, known as 'Naada Kavi' (Poet of the Land).",
+              "kn": "ಪ್ರಸಿದ್ಧ ಕನ್ನಡ ಕವಿ ಮತ್ತು ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ವಿಜೇತ, 'ನಾಡ ಕವಿ' ಎಂದು ಕರೆಯಲ್ಪಡುತ್ತಾರೆ."
+            }
+          }
+        ],
+        "agricultureEconomy": [
+          {
+            "name": {
+              "en": "Cotton",
+              "kn": "ಹತ್ತಿ"
+            },
+            "description": {
+              "en": "Major cotton producing region with textile industries.",
+              "kn": "ವಸ್ತ್ರೋದ್ಯಮಗಳೊಂದಿಗೆ ಪ್ರಮುಖ ಹತ್ತಿ ಉತ್ಪಾದನಾ ಪ್ರದೇಶ."
+            },
+            "photo": "assets/images/cotton.jpg"
+          }
+        ],
+        "industries": [
+          {
+            "name": {
+              "en": "Textile Industries",
+              "kn": "ವಸ್ತ್ರೋದ್ಯಮಗಳು"
+            },
+            "description": {
+              "en": "Thriving textile manufacturing sector.",
+              "kn": "ವಿಕಸನಗೊಳ್ಳುತ್ತಿರುವ ವಸ್ತ್ರ ತಯಾರಿಕಾ ಕ್ಷೇತ್ರ."
+            },
+            "photo": "https://images.unsplash.com/photo-1581056771107-24ca5f033842?w=400&h=300&fit=crop"
+          }
+        ],
+        "naturalSanctuaries": [],
+        "touristAttractions": [
+          {
+            "name": {
+              "en": "Unkal Lake",
+              "kn": "ಉಂಕಲ್ ಸರೋವರ"
+            },
+            "description": {
+              "en": "Beautiful lake featuring Lord Basavanna's statue and boating.",
+              "kn": "ಲಾರ್ಡ್ ಬಸವಣ್ಣನ ಪ್ರತಿಮೆ ಮತ್ತು ಬೋಟಿಂಗ್ ಅನ್ನು ಒಳಗೊಂಡಿರುವ ಸುಂದರ ಸರೋವರ."
+            },
+            "photo": "assets/images/unakal lake.jpg"
+          },
+          {
+            "name": {
+              "en": "Chandramouleshwara Temple",
+              "kn": "ಚಂದ್ರಮೌಲೇಶ್ವರ ದೇವಾಲಯ"
+            },
+            "description": {
+              "en": "900-year-old temple showcasing Chalukyan architecture.",
+              "kn": "ಚಾಲುಕ್ಯ ವಾಸ್ತುಶಿಲ್ಪವನ್ನು ಪ್ರದರ್ಶಿಸುವ 900 ವರ್ಷಗಳ ಹಳೆಯ ದೇವಾಲಯ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/3/39/Chandramouleshwara_Temple_Unkal.jpg"
+          },
+          {
+            "name": {
+              "en": "Sadhanakeri Park",
+              "kn": "ಸಾಧನಕೇರಿ ಪಾರ್ಕ್"
+            },
+            "description": {
+              "en": "Peaceful park dedicated to poet Da. Ra. Bendre.",
+              "kn": "ಕವಿ ಡಾ. ರಾ. ಬೇಂದ್ರೆಗೆ ಸಮರ್ಪಿತವಾದ ಶಾಂತ ಪಾರ್ಕ್."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sadhankeri_Park_Dharwad.jpg"
+          },
+          {
+            "name": {
+              "en": "ISKCON Hubballi",
+              "kn": "ಇಸ್ಕಾನ್ ಹುಬ್ಬಳ್ಳಿ"
+            },
+            "description": {
+              "en": "Large spiritual complex attracting thousands of visitors.",
+              "kn": "ಸಾವಿರಾರು ಭೇಟಿಗಾರರನ್ನು ಆಕರ್ಷಿಸುವ ದೊಡ್ಡ ಆಧ್ಯಾತ್ಮಿಕ ಸಂಕೀರ್ಣ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ee/ISKCON_Temple_Hubballi.jpg"
+          },
+          {
+            "name": {
+              "en": "Indira Glass House Garden",
+              "kn": "ಇಂದಿರಾ ಗ್ಲಾಸ್ ಹೌಸ್ ಗಾರ್ಡನ್"
+            },
+            "description": {
+              "en": "Horticultural garden famous for flower shows and fairs.",
+              "kn": "ಹೂವಿನ ಪ್ರದರ್ಶನಗಳು ಮತ್ತು ಜಾತ್ರೆಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾದ ತೋಟಗಾರಿಕೆಯ ಉದ್ಯಾನ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Indira_Glass_House_Hubli.jpg"
+          },
+          {
+            "name": {
+              "en": "Nrupatunga Betta",
+              "kn": "ನೃಪತುಂಗ ಬೆಟ್ಟ"
+            },
+            "description": {
+              "en": "Hilltop park offering panoramic view of Hubballi city.",
+              "kn": "ಹುಬ್ಬಳ್ಳಿ ನಗರದ ಪ್ಯಾನೊರಮಿಕ್ ನೋಟವನ್ನು ಒದಗಿಸುವ ಬೆಟ್ಟದ ಮೇಲಿನ ಪಾರ್ಕ್."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Nrupatunga_Betta_Hubli.jpg"
+          },
+          {
+            "name": {
+              "en": "Tech Park Hubli",
+              "kn": "ಟೆಕ್ ಪಾರ್ಕ್ ಹುಬ್ಬಳ್ಳಿ"
+            },
+            "description": {
+              "en": "Industrial and IT Hub in Hubballi-Dharwad region.",
+              "kn": "ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ ಪ್ರದೇಶದಲ್ಲಿ ಕೈಗಾರಿಕಾ ಮತ್ತು ಐಟಿ ಕೇಂದ್ರ."
+            },
+            "photo": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop"
+          },
+          {
+            "name": {
+              "en": "Utsav Rock Garden",
+              "kn": "ಉತ್ಸವ ರಾಕ್ ಗಾರ್ಡನ್"
+            },
+            "description": {
+              "en": "Unique sculptural museum near Hubballi-Dharwad featuring rock sculptures.",
+              "kn": "ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡದ ಬಳಿ ಬಂಡೆ ಶಿಲ್ಪಗಳನ್ನು ಒಳಗೊಂಡಿರುವ ಅನನ್ಯ ಶಿಲ್ಪ ಸಂಗ್ರಹಾಲಯ."
+            },
+            "photo": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop"
+          }
+        ],
+        "notablePeople": [
+          {
+            "name": {
+              "en": "D.R. Bendre",
+              "kn": "ಡಿ.ಆರ್. ಬೇಂದ್ರೆ"
+            },
+            "description": {
+              "en": "Renowned Kannada poet and Jnanpith awardee, known as 'Naada Kavi' (Poet of the Land).",
+              "kn": "ಪ್ರಸಿದ್ಧ ಕನ್ನಡ ಕವಿ ಮತ್ತು ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ವಿಜೇತ, 'ನಾಡ ಕವಿ' ಎಂದು ಕರೆಯಲ್ಪಡುತ್ತಾರೆ."
+            }
+          },
+          {
+            "name": {
+              "en": "Puttaraja Gawai — Saint-musician",
+              "kn": "ಪುಟ್ಟರಾಜ ಗವಾಯಿ — ಸಂತ-ಸಂಗೀತಗಾರ"
+            },
+            "description": {
+              "en": "Saint-musician, scholar, and composer known for Veena mastery.",
+              "kn": "ವೀಣಾ ಪಾಂಡಿತ್ಯಕ್ಕೆ ಹೆಸರುವಾಸಿಯಾದ ಸಂತ-ಸಂಗೀತಗಾರ, ವಿದ್ವಾಂಸ ಮತ್ತು ಸಂಯೋಜಕ."
+            }
+          },
+          {
+            "name": {
+              "en": "Bhimsen Joshi — Hindustani singer",
+              "kn": "ಭೀಮಸೇನ್ ಜೋಶಿ — ಹಿಂದುಸ್ತಾನಿ ಗಾಯಕ"
+            },
+            "description": {
+              "en": "Legendary Hindustani classical singer, Bharat Ratna awardee.",
+              "kn": "ದಂತಕಥೆಯ ಹಿಂದುಸ್ತಾನಿ ಶಾಸ್ತ್ರೀಯ ಗಾಯಕ, ಭಾರತ ರತ್ನ ಪ್ರಶಸ್ತಿ ವಿಜೇತ."
+            }
+          },
+          {
+            "name": {
+              "en": "Gangubai Hangal — Classical musician",
+              "kn": "ಗಂಗೂಬಾಯಿ ಹಂಗಲ್ — ಶಾಸ್ತ್ರೀಯ ಸಂಗೀತಗಾರ"
+            },
+            "description": {
+              "en": "Renowned Hindustani classical vocalist and Padma Bhushan awardee.",
+              "kn": "ಪ್ರಸಿದ್ಧ ಹಿಂದುಸ್ತಾನಿ ಶಾಸ್ತ್ರೀಯ ಗಾಯಕಿ ಮತ್ತು ಪದ್ಮಭೂಷಣ ಪ್ರಶಸ್ತಿ ವಿಜೇತ."
+            }
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Gadag",
+          "kn": "ಗದಗ"
+        },
+        "mainPhoto": "assets/images/gadag main.jpg",
+        "coordinates": {
+          "lat": 15.4299,
+          "lng": 75.6311
+        },
+        "geography": {
+          "en": "Gadag is located in the northern part of Karnataka, known for its rich cultural heritage and historical significance. The district covers approximately 4,656 square kilometers and is characterized by its semi-arid climate and agricultural landscape.",
+          "kn": "ಗದಗವು ಕರ್ನಾಟಕದ ಉತ್ತರ ಭಾಗದಲ್ಲಿ ನೆಲೆಗೊಂಡಿದೆ, ಅದರ ಸಮೃದ್ಧ ಸಾಂಸ್ಕೃತಿಕ ಆನುವಂಶಿಕತೆ ಮತ್ತು ಐತಿಹಾಸಿಕ ಮಹತ್ವಕ್ಕೆ ಹೆಸರುವಾಸಿಯಾಗಿದೆ. ಜಿಲ್ಲೆಯು ಸುಮಾರು 4,656 ಚದರ ಕಿಲೋಮೀಟರ್ ಪ್ರದೇಶವನ್ನು ಒಳಗೊಂಡಿದೆ ಮತ್ತು ಅದರ ಅರೆ-ಶುಷ್ಕ ಹವಾಮಾನ ಮತ್ತು ಕೃಷಿ ಭೂಮಿಯಿಂದ ನಿರೂಪಿಸಲ್ಪಟ್ಟಿದೆ."
+        },
+        "historicalPlaces": [
+          {
+            "name": {
+              "en": "Trikuteshwara Temple",
+              "kn": "ತ್ರಿಕೂಟೇಶ್ವರ ದೇವಾಲಯ"
+            },
+            "description": {
+              "en": "Ancient temple complex with intricate architecture dating back to the Chalukya period.",
+              "kn": "ಚಾಲುಕ್ಯ ಕಾಲದಿಂದ ಹಿಂದಿನ ಸಂಕೀರ್ಣ ವಾಸ್ತುಶಿಲ್ಪದಿಂದ ಕೂಡಿದ ಪ್ರಾಚೀನ ದೇವಾಲಯ ಸಂಕೀರ್ಣ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/9/95/Trikuteshwara_Temple_Gadag.jpg"
+          }
+        ],
+        "cultureFestivals": [
+          {
+            "name": {
+              "en": "Gadag Utsava",
+              "kn": "ಗದಗ ಉತ್ಸವ"
+            },
+            "description": {
+              "en": "Annual cultural festival celebrating local traditions and arts.",
+              "kn": "ಸ್ಥಳೀಯ ಸಂಪ್ರದಾಯಗಳು ಮತ್ತು ಕಲೆಗಳನ್ನು ಆಚರಿಸುವ ವಾರ್ಷಿಕ ಸಾಂಸ್ಕೃತಿಕ ಉತ್ಸವ."
+            },
+            "photo": "https://images.unsplash.com/photo-1603574670812-d24560880210?w=400&h=300&fit=crop"
+          }
+        ],
+        "food": [
+          {
+            "name": {
+              "en": "Traditional Jowar Roti",
+              "kn": "ಸಾಂಪ್ರದಾಯಿಕ ಜೋಳ ರೊಟ್ಟಿ"
+            },
+            "description": {
+              "en": "Traditional millet-based flatbread, staple of the region.",
+              "kn": "ಸಾಂಪ್ರದಾಯಿಕ ಜೋಳ ಆಧಾರಿತ ರೊಟ್ಟಿ, ಪ್ರದೇಶದ ಮುಖ್ಯ ಆಹಾರ."
+            },
+            "photo": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=300&fit=crop"
+          }
+        ],
+        "notablePeople": [
+          {
+            "name": {
+              "en": "Pandit Puttaraj Gawai",
+              "kn": "ಪಂಡಿತ್ ಪುಟ್ಟರಾಜ ಗವಾಯಿ"
+            },
+            "description": {
+              "en": "Renowned musician and Veena maestro.",
+              "kn": "ಪ್ರಸಿದ್ಧ ಸಂಗೀತಗಾರ ಮತ್ತು ವೀಣಾ ಮಾಸ್ಟ್ರೊ."
+            }
+          }
+        ],
+        "agricultureEconomy": [
+          {
+            "name": {
+              "en": "Jowar and Tur",
+              "kn": "ಜೋಳ ಮತ್ತು ತೊಗರಿ"
+            },
+            "description": {
+              "en": "Primary crops include jowar (sorghum) and tur (pigeon pea).",
+              "kn": "ಪ್ರಾಥಮಿಕ ಬೆಳೆಗಳು ಜೋಳ (ಸೋರ್ಗಮ್) ಮತ್ತು ತೊಗರಿ (ಕಬುತಿ) ಸೇರಿವೆ."
+            },
+            "photo": "https://images.unsplash.com/photo-1593113598332-cd288d649433?w=400&h=300&fit=crop"
+          }
+        ],
+        "industries": [],
+        "naturalSanctuaries": [],
+        "touristAttractions": [
+          {
+            "name": {
+              "en": "Trikuteshwara Temple",
+              "kn": "ತ್ರಿಕೂಟೇಶ್ವರ ದೇವಾಲಯ"
+            },
+            "description": {
+              "en": "Renowned Chalukyan temple dedicated to Lord Shiva.",
+              "kn": "ಲಾರ್ಡ್ ಶಿವನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪ್ರಸಿದ್ಧ ಚಾಲುಕ್ಯ ದೇವಾಲಯ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/9/95/Trikuteshwara_Temple_Gadag.jpg"
+          },
+          {
+            "name": {
+              "en": "Lakkundi Stepwells",
+              "kn": "ಲಕ್ಕುಂಡಿ ಬಾವಿಗಳು"
+            },
+            "description": {
+              "en": "Village of stepwells and temples reflecting ancient art.",
+              "kn": "ಪ್ರಾಚೀನ ಕಲೆಯನ್ನು ಪ್ರತಿಬಿಂಬಿಸುವ ಬಾವಿಗಳು ಮತ್ತು ದೇವಾಲಯಗಳ ಗ್ರಾಮ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Lakkundi_Stepwell.jpg"
+          },
+          {
+            "name": {
+              "en": "Dambal Temple",
+              "kn": "ದಂಬಲ್ ದೇವಾಲಯ"
+            },
+            "description": {
+              "en": "Jain-Hindu temple site known for its ancient carvings.",
+              "kn": "ಅದರ ಪ್ರಾಚೀನ ಕೆತ್ತನೆಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾದ ಜೈನ-ಹಿಂದೂ ದೇವಾಲಯ ಸ್ಥಳ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Dambal_Temple_Gadag.jpg"
+          },
+          {
+            "name": {
+              "en": "Veeranarayana Temple",
+              "kn": "ವೀರನಾರಾಯಣ ದೇವಾಲಯ"
+            },
+            "description": {
+              "en": "Architectural gem known for exquisite carvings and legends.",
+              "kn": "ಉತ್ತಮ ಕೆತ್ತನೆಗಳು ಮತ್ತು ದಂತಕಥೆಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾದ ವಾಸ್ತುಶಿಲ್ಪದ ರತ್ನ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/6/68/Veeranarayana_Temple_Gadag.jpg"
+          },
+          {
+            "name": {
+              "en": "Itagi Mahadeva Temple",
+              "kn": "ಇಟಗಿ ಮಹಾದೇವ ದೇವಾಲಯ"
+            },
+            "description": {
+              "en": "Considered the 'Emperor among Temples' of the Chalukya era.",
+              "kn": "ಚಾಲುಕ್ಯ ಯುಗದ 'ದೇವಾಲಯಗಳ ನಡುವೆ ಚಕ್ರವರ್ತಿ' ಎಂದು ಪರಿಗಣಿಸಲಾಗಿದೆ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/2/25/Itagi_Mahadeva_Temple.jpg"
+          }
+        ],
+        "notablePeople": [
+          {
+            "name": {
+              "en": "Pandit Puttaraj Gawai",
+              "kn": "ಪಂಡಿತ್ ಪುಟ್ಟರಾಜ ಗವಾಯಿ"
+            },
+            "description": {
+              "en": "Renowned musician and Veena maestro.",
+              "kn": "ಪ್ರಸಿದ್ಧ ಸಂಗೀತಗಾರ ಮತ್ತು ವೀಣಾ ಮಾಸ್ಟ್ರೊ."
+            }
+          },
+          {
+            "name": {
+              "en": "Kumaravyasa — Epic poet",
+              "kn": "ಕುಮಾರವ್ಯಾಸ — ಮಹಾಕಾವ್ಯ ಕವಿ"
+            },
+            "description": {
+              "en": "Medieval poet who authored Karnata Bharata Kathamanjari, also known as Narayanappa.",
+              "kn": "ಕರ್ನಾಟ ಭಾರತ ಕಥಾಮಂಜರಿ ಬರೆದ ಮಧ್ಯಕಾಲೀನ ಕವಿ, ನಾರಾಯಣಪ್ಪ ಎಂದೂ ಕರೆಯಲ್ಪಡುತ್ತಾರೆ."
+            }
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Haveri",
+          "kn": "ಹಾವೇರಿ"
+        },
+        "mainPhoto": "assets/images/haveri main.jpg",
+        "coordinates": {
+          "lat": 14.7953,
+          "lng": 75.4040
+        },
+        "geography": {
+          "en": "Haveri is located in the central part of Karnataka, known for its agricultural prosperity and cultural heritage. The district covers approximately 4,823 square kilometers and features a mix of plains and hilly terrain.",
+          "kn": "ಹಾವೇರಿ ಕರ್ನಾಟಕದ ಮಧ್ಯ ಭಾಗದಲ್ಲಿ ನೆಲೆಗೊಂಡಿದೆ, ಅದರ ಕೃಷಿ ಸಮೃದ್ಧಿ ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಆನುವಂಶಿಕತೆಗೆ ಹೆಸರುವಾಸಿಯಾಗಿದೆ. ಜಿಲ್ಲೆಯು ಸುಮಾರು 4,823 ಚದರ ಕಿಲೋಮೀಟರ್ ಪ್ರದೇಶವನ್ನು ಒಳಗೊಂಡಿದೆ ಮತ್ತು ಸಮತಲ ಮತ್ತು ಬೆಟ್ಟದ ಭೂಮಿಯ ಮಿಶ್ರಣವನ್ನು ಹೊಂದಿದೆ."
+        },
+        "historicalPlaces": [
+          {
+            "name": {
+              "en": "Siddheshwara Temple",
+              "kn": "ಸಿದ್ಧೇಶ್ವರ ದೇವಾಲಯ"
+            },
+            "description": {
+              "en": "Ancient temple with intricate carvings and architectural beauty.",
+              "kn": "ಸಂಕೀರ್ಣ ಕೆತ್ತನೆಗಳು ಮತ್ತು ವಾಸ್ತುಶಿಲ್ಪದ ಸೌಂದರ್ಯದಿಂದ ಕೂಡಿದ ಪ್ರಾಚೀನ ದೇವಾಲಯ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/3/32/Siddheshwara_Temple_Haveri.jpg"
+          }
+        ],
+        "cultureFestivals": [
+          {
+            "name": {
+              "en": "Haveri Utsava",
+              "kn": "ಹಾವೇರಿ ಉತ್ಸವ"
+            },
+            "description": {
+              "en": "Cultural festival showcasing local traditions and performing arts.",
+              "kn": "ಸ್ಥಳೀಯ ಸಂಪ್ರದಾಯಗಳು ಮತ್ತು ಪ್ರದರ್ಶನ ಕಲೆಗಳನ್ನು ಪ್ರದರ್ಶಿಸುವ ಸಾಂಸ್ಕೃತಿಕ ಉತ್ಸವ."
+            },
+            "photo": "https://images.unsplash.com/photo-1603574670812-d24560880210?w=400&h=300&fit=crop"
+          }
+        ],
+        "food": [
+          {
+            "name": {
+              "en": "Haveri Special Thali",
+              "kn": "ಹಾವೇರಿ ವಿಶೇಷ ಥಾಲಿ"
+            },
+            "description": {
+              "en": "Traditional meal with various local delicacies.",
+              "kn": "ವಿವಿಧ ಸ್ಥಳೀಯ ಪದಾರ್ಥಗಳೊಂದಿಗೆ ಸಾಂಪ್ರದಾಯಿಕ ಭೋಜನ."
+            },
+            "photo": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=300&fit=crop"
+          }
+        ],
+        "notablePeople": [],
+        "agricultureEconomy": [
+          {
+            "name": {
+              "en": "Sunflower",
+              "kn": "ಸೂರ್ಯಕಾಂತಿ"
+            },
+            "description": {
+              "en": "Major sunflower cultivation area producing high-quality oil seeds.",
+              "kn": "ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಎಣ್ಣೆ ಬೀಜಗಳನ್ನು ಉತ್ಪಾದಿಸುವ ಪ್ರಮುಖ ಸೂರ್ಯಕಾಂತಿ ಬೆಳೆ ಪ್ರದೇಶ."
+            },
+            "photo": "https://images.unsplash.com/photo-1597848212624-e59336e5e8b8?w=400&h=300&fit=crop"
+          }
+        ],
+        "industries": [],
+        "naturalSanctuaries": [],
+        "touristAttractions": [
+          {
+            "name": {
+              "en": "Ranebennur Blackbuck Sanctuary",
+              "kn": "ರಣೇಬೆನ್ನೂರು ಕೃಷ್ಣಮೃಗ ಅಭಯಾರಣ್ಯ"
+            },
+            "description": {
+              "en": "Wildlife sanctuary protecting blackbucks and rare birds.",
+              "kn": "ಕೃಷ್ಣಮೃಗಗಳು ಮತ್ತು ಅಪರೂಪದ ಪಕ್ಷಿಗಳನ್ನು ರಕ್ಷಿಸುವ ವನ್ಯಜೀವಿ ಅಭಯಾರಣ್ಯ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ranebennur_Blackbuck_Sanctuary.jpg"
+          },
+          {
+            "name": {
+              "en": "Byadgi Chili Market",
+              "kn": "ಬ್ಯಾಡಗಿ ಮೆಣಸಿನಕಾಯಿ ಮಾರುಕಟ್ಟೆ"
+            },
+            "description": {
+              "en": "Asia-famous chili trading hub known for Byadgi red chilies.",
+              "kn": "ಬ್ಯಾಡಗಿ ಕೆಂಪು ಮೆಣಸಿನಕಾಯಿಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾದ ಏಷ್ಯಾ-ಪ್ರಸಿದ್ಧ ಮೆಣಸಿನಕಾಯಿ ವ್ಯಾಪಾರ ಕೇಂದ್ರ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Byadgi_Chilli_Market.jpg"
+          },
+          {
+            "name": {
+              "en": "Hangal Tarakeshwara Temple",
+              "kn": "ಹಂಗಲ್ ತಾರಕೇಶ್ವರ ದೇವಾಲಯ"
+            },
+            "description": {
+              "en": "Magnificent Chalukya temple famous for its massive Nandi.",
+              "kn": "ಅದರ ಬೃಹತ್ ನಂದಿಗೆ ಹೆಸರುವಾಸಿಯಾದ ಭವ್ಯವಾದ ಚಾಲುಕ್ಯ ದೇವಾಲಯ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Tarakeshwara_Temple_Hangal.jpg"
+          },
+          {
+            "name": {
+              "en": "Bankapura Peacock Sanctuary",
+              "kn": "ಬಂಕಾಪುರ ನವಿಲು ಅಭಯಾರಣ್ಯ"
+            },
+            "description": {
+              "en": "Exclusive sanctuary dedicated to peacocks and heritage ruins.",
+              "kn": "ನವಿಲುಗಳು ಮತ್ತು ಪರಂಪರೆಯ ಕುರುಹುಗಳಿಗೆ ಸಮರ್ಪಿತವಾದ ವಿಶೇಷ ಅಭಯಾರಣ್ಯ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Bankapura_Peacock_Sanctuary.jpg"
+          },
+          {
+            "name": {
+              "en": "Siddheshwara Temple, Haveri",
+              "kn": "ಸಿದ್ಧೇಶ್ವರ ದೇವಾಲಯ, ಹಾವೇರಿ"
+            },
+            "description": {
+              "en": "Temple showcasing Chalukyan-era design and sculptures.",
+              "kn": "ಚಾಲುಕ್ಯ-ಯುಗದ ವಿನ್ಯಾಸ ಮತ್ತು ಶಿಲ್ಪಗಳನ್ನು ಪ್ರದರ್ಶಿಸುವ ದೇವಾಲಯ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/3/32/Siddheshwara_Temple_Haveri.jpg"
+          }
+        ],
+        "naturalSanctuaries": [
+          {
+            "name": {
+              "en": "Attiveri Bird Sanctuary",
+              "kn": "ಅಟ್ಟಿವೇರಿ ಪಕ್ಷಿ ಅಭಯಾರಣ್ಯ"
+            },
+            "description": {
+              "en": "Bird sanctuary shared with Uttara Kannada District, home to various migratory and resident birds.",
+              "kn": "ಉತ್ತರ ಕನ್ನಡ ಜಿಲ್ಲೆಯೊಂದಿಗೆ ಹಂಚಿಕೊಂಡ ಪಕ್ಷಿ ಅಭಯಾರಣ್ಯ, ವಿವಿಧ ವಲಸೆ ಮತ್ತು ನಿವಾಸಿ ಪಕ್ಷಿಗಳ ಆವಾಸಸ್ಥಾನ."
+            },
+            "photo": "assets/images/Attiveri Bird Sanctuary.jpg"
+          },
+          {
+            "name": {
+              "en": "Ranebennur Blackbuck Sanctuary",
+              "kn": "ರಣೇಬೆನ್ನೂರು ಕೃಷ್ಣಮೃಗ ಅಭಯಾರಣ್ಯ"
+            },
+            "description": {
+              "en": "Wildlife sanctuary protecting blackbucks and rare birds.",
+              "kn": "ಕೃಷ್ಣಮೃಗಗಳು ಮತ್ತು ಅಪರೂಪದ ಪಕ್ಷಿಗಳನ್ನು ರಕ್ಷಿಸುವ ವನ್ಯಜೀವಿ ಅಭಯಾರಣ್ಯ."
+            },
+            "photo": "assets/images/Unchalli Waterfalls.jpg"
+          }
+        ],
+        "folkDances": [
+          {
+            "name": {
+              "en": "Suggi Kunita",
+              "kn": "ಸುಗ್ಗಿ ಕುಣಿತ"
+            },
+            "photo": "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=400&h=300&fit=crop"
+          }
+        ],
+        "notablePeople": [
+          {
+            "name": {
+              "en": "Chennaveera Kanavi — Poet",
+              "kn": "ಚೆನ್ನವೀರ ಕಣವಿ — ಕವಿ"
+            },
+            "description": {
+              "en": "Eminent Kannada poet from Haveri, prominent in Belagavi division literary heritage.",
+              "kn": "ಹಾವೇರಿಯಿಂದ ಬಂದ ಪ್ರಸಿದ್ಧ ಕನ್ನಡ ಕವಿ, ಬೆಳಗಾವಿ ವಿಭಾಗದ ಸಾಹಿತ್ಯಿಕ ಪರಂಪರೆಯಲ್ಲಿ ಪ್ರಮುಖ."
+            }
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Bagalkote",
+          "kn": "ಬಾಗಲಕೋಟೆ"
+        },
+        "mainPhoto": "assets/images/bagalkot main.jpg",
+        "coordinates": {
+          "lat": 16.1850,
+          "lng": 75.7000
+        },
+        "geography": {
+          "en": "Bagalkote is located in the northern part of Karnataka, known for its proximity to the UNESCO World Heritage site of Pattadakal. The district covers approximately 6,575 square kilometers and is characterized by the Krishna and Ghataprabha rivers flowing through it.",
+          "kn": "ಬಾಗಲಕೋಟೆ ಕರ್ನಾಟಕದ ಉತ್ತರ ಭಾಗದಲ್ಲಿ ನೆಲೆಗೊಂಡಿದೆ, ಪಟ್ಟದಕಲ್ಲಿನ ಯುನೆಸ್ಕೊ ವಿಶ್ವ ಪರಂಪರೆಯ ಸ್ಥಳಕ್ಕೆ ಸಮೀಪಕ್ಕೆ ಹೆಸರುವಾಸಿಯಾಗಿದೆ. ಜಿಲ್ಲೆಯು ಸುಮಾರು 6,575 ಚದರ ಕಿಲೋಮೀಟರ್ ಪ್ರದೇಶವನ್ನು ಒಳಗೊಂಡಿದೆ ಮತ್ತು ಅದರ ಮೂಲಕ ಹರಿಯುವ ಕೃಷ್ಣ ಮತ್ತು ಘಟಪ್ರಭಾ ನದಿಗಳಿಂದ ನಿರೂಪಿಸಲ್ಪಟ್ಟಿದೆ."
+        },
+        "historicalPlaces": [
+          {
+            "name": {
+              "en": "Pattadakal",
+              "kn": "ಪಟ್ಟದಕಲ್ಲು"
+            },
+            "description": {
+              "en": "UNESCO World Heritage site with magnificent Chalukyan temples and architecture.",
+              "kn": "ಭವ್ಯವಾದ ಚಾಲುಕ್ಯ ದೇವಾಲಯಗಳು ಮತ್ತು ವಾಸ್ತುಶಿಲ್ಪದಿಂದ ಕೂಡಿದ ಯುನೆಸ್ಕೊ ವಿಶ್ವ ಪರಂಪರೆಯ ಸ್ಥಳ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pattadakal_Temples.jpg"
+          },
+          {
+            "name": {
+              "en": "Aihole",
+              "kn": "ಐಹೊಳೆ"
+            },
+            "description": {
+              "en": "Known as the 'Cradle of Indian Architecture' with over 125 temples.",
+              "kn": "125ಕ್ಕೂ ಹೆಚ್ಚು ದೇವಾಲಯಗಳೊಂದಿಗೆ 'ಭಾರತೀಯ ವಾಸ್ತುಶಿಲ್ಪದ ಜನನಸ್ಥಳ' ಎಂದು ಕರೆಯಲ್ಪಡುತ್ತದೆ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/8/83/Aihole_Hindu_Temple.jpg"
+          }
+        ],
+        "cultureFestivals": [
+          {
+            "name": {
+              "en": "Pattadakal Dance Festival",
+              "kn": "ಪಟ್ಟದಕಲ್ಲು ನೃತ್ಯ ಉತ್ಸವ"
+            },
+            "description": {
+              "en": "Annual dance festival celebrating classical Indian dance forms at the historic site.",
+              "kn": "ಐತಿಹಾಸಿಕ ಸ್ಥಳದಲ್ಲಿ ಶಾಸ್ತ್ರೀಯ ಭಾರತೀಯ ನೃತ್ಯ ರೂಪಗಳನ್ನು ಆಚರಿಸುವ ವಾರ್ಷಿಕ ನೃತ್ಯ ಉತ್ಸವ."
+            },
+            "photo": "assets/images/Pattadakal Dance Festival.jpg"
+          }
+        ],
+        "food": [
+          {
+            "name": {
+              "en": "Local Specialties",
+              "kn": "ಸ್ಥಳೀಯ ವಿಶೇಷತೆಗಳು"
+            },
+            "description": {
+              "en": "Traditional North Karnataka cuisine with jowar roti and various curries.",
+              "kn": "ಜೋಳ ರೊಟ್ಟಿ ಮತ್ತು ವಿವಿಧ ಕರಿಗಳೊಂದಿಗೆ ಸಾಂಪ್ರದಾಯಿಕ ಉತ್ತರ ಕರ್ನಾಟಕ ಪಾಕಶೈಲಿ."
+            },
+            "photo": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=300&fit=crop"
+          }
+        ],
+        "notablePeople": [],
+        "agricultureEconomy": [
+          {
+            "name": {
+              "en": "Cotton and Sugarcane",
+              "kn": "ಹತ್ತಿ ಮತ್ತು ಕಬ್ಬು"
+            },
+            "description": {
+              "en": "Major agricultural products include cotton and sugarcane.",
+              "kn": "ಪ್ರಮುಖ ಕೃಷಿ ಉತ್ಪನ್ನಗಳು ಹತ್ತಿ ಮತ್ತು ಕಬ್ಬು ಸೇರಿವೆ."
+            },
+            "photo": "https://images.unsplash.com/photo-1586802978403-1286f5fa9e40?w=400&h=300&fit=crop"
+          }
+        ],
+        "industries": [],
+        "naturalSanctuaries": [],
+        "touristAttractions": [
+          {
+            "name": {
+              "en": "Badami Cave Temples",
+              "kn": "ಬಾದಾಮಿ ಗುಹಾ ದೇವಾಲಯಗಳು"
+            },
+            "description": {
+              "en": "Rock-cut Chalukyan temples known for stunning carvings.",
+              "kn": "ಆಕರ್ಷಕ ಕೆತ್ತನೆಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾದ ಬಂಡೆ ಕತ್ತರಿಸಿದ ಚಾಲುಕ್ಯ ದೇವಾಲಯಗಳು."
+            },
+            "photo": "assets/images/Badami Cave Temples.JPG"
+          },
+          {
+            "name": {
+              "en": "Aihole Temple Complex",
+              "kn": "ಐಹೊಳೆ ದೇವಾಲಯ ಸಂಕೀರ್ಣ"
+            },
+            "description": {
+              "en": "Cradle of Indian temple architecture with 100+ shrines.",
+              "kn": "100+ ದೇವಾಲಯಗಳೊಂದಿಗೆ ಭಾರತೀಯ ದೇವಾಲಯ ವಾಸ್ತುಶಿಲ್ಪದ ಜನನಸ್ಥಳ."
+            },
+            "photo": "assets/images/Aihole.jpg"
+          },
+          {
+            "name": {
+              "en": "Pattadakal Temples",
+              "kn": "ಪಟ್ಟದಕಲ್ಲು ದೇವಾಲಯಗಳು"
+            },
+            "description": {
+              "en": "UNESCO World Heritage site showcasing Chalukyan art.",
+              "kn": "ಚಾಲುಕ್ಯ ಕಲೆಯನ್ನು ಪ್ರದರ್ಶಿಸುವ ಯುನೆಸ್ಕೊ ವಿಶ್ವ ಪರಂಪರೆಯ ಸ್ಥಳ."
+            },
+            "photo": "assets/images/Pattadakal Temples.jpg"
+          },
+          {
+            "name": {
+              "en": "Banashankari Temple",
+              "kn": "ಬನಶಂಕರಿ ದೇವಾಲಯ"
+            },
+            "description": {
+              "en": "Historic temple dedicated to Goddess Banashankari.",
+              "kn": "ದೇವಿ ಬನಶಂಕರಿಗೆ ಸಮರ್ಪಿತವಾದ ಐತಿಹಾಸಿಕ ದೇವಾಲಯ."
+            },
+            "photo": "assets/images/Banashankari Temple.jpg"
+          },
+          {
+            "name": {
+              "en": "Kudalasangama",
+              "kn": "ಕೂಡಲಸಂಗಮ"
+            },
+            "description": {
+              "en": "Sacred confluence of Krishna and Malaprabha rivers.",
+              "kn": "ಕೃಷ್ಣ ಮತ್ತು ಮಲಪ್ರಭಾ ನದಿಗಳ ಪವಿತ್ರ ಸಂಗಮ."
+            },
+            "photo": "assets/images/Kudalasangama.jpg"
+          },
+          {
+            "name": {
+              "en": "Almatti Dam",
+              "kn": "ಅಲಮಟ್ಟಿ ಧಾಮ್"
+            },
+            "description": {
+              "en": "Scenic reservoir offering boating and gardens.",
+              "kn": "ಬೋಟಿಂಗ್ ಮತ್ತು ಉದ್ಯಾನವನಗಳನ್ನು ಒದಗಿಸುವ ಸುಂದರ ಜಲಾಶಯ."
+            },
+            "photo": "assets/images/Almatti Dam.jpg"
+          },
+          {
+            "name": {
+              "en": "Badami Fort",
+              "kn": "ಬಾದಾಮಿ ಕೋಟೆ"
+            },
+            "description": {
+              "en": "Historic fort in Badami with ancient architecture and scenic views.",
+              "kn": "ಪ್ರಾಚೀನ ವಾಸ್ತುಶಿಲ್ಪ ಮತ್ತು ಸುಂದರ ನೋಟಗಳೊಂದಿಗೆ ಬಾದಾಮಿಯಲ್ಲಿನ ಐತಿಹಾಸಿಕ ಕೋಟೆ."
+            },
+            "photo": "assets/images/Badami Fort.jpg"
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Vijayapura",
+          "kn": "ವಿಜಯಪುರ"
+        },
+        "mainPhoto": "assets/images/bijagur main.jpg",
+        "coordinates": {
+          "lat": 16.8244,
+          "lng": 75.7154
+        },
+        "geography": {
+          "en": "Vijayapura, formerly known as Bijapur, is located in the northern part of Karnataka. The city is famous for its historical monuments, particularly from the Adil Shahi dynasty. The district covers approximately 10,494 square kilometers and features a semi-arid climate.",
+          "kn": "ವಿಜಯಪುರ, ಹಿಂದೆ ಬಿಜಾಪುರ ಎಂದು ಕರೆಯಲ್ಪಡುತ್ತಿತ್ತು, ಕರ್ನಾಟಕದ ಉತ್ತರ ಭಾಗದಲ್ಲಿ ನೆಲೆಗೊಂಡಿದೆ. ನಗರವು ಅದರ ಐತಿಹಾಸಿಕ ಸ್ಮಾರಕಗಳಿಗೆ, ವಿಶೇಷವಾಗಿ ಆದಿಲ್ ಶಾಹಿ ರಾಜವಂಶದಿಂದ ಪ್ರಸಿದ್ಧವಾಗಿದೆ. ಜಿಲ್ಲೆಯು ಸುಮಾರು 10,494 ಚದರ ಕಿಲೋಮೀಟರ್ ಪ್ರದೇಶವನ್ನು ಒಳಗೊಂಡಿದೆ ಮತ್ತು ಅರೆ-ಶುಷ್ಕ ಹವಾಮಾನವನ್ನು ಹೊಂದಿದೆ."
+        },
+        "historicalPlaces": [
+          {
+            "name": {
+              "en": "Gol Gumbaz",
+              "kn": "ಗೋಲ್ ಗುಂಬಜ್"
+            },
+            "description": {
+              "en": "Famous mausoleum with the world's second-largest dome and whispering gallery.",
+              "kn": "ವಿಶ್ವದ ಎರಡನೇ ಅತಿದೊಡ್ಡ ಗುಂಬಜ್ ಮತ್ತು ವಿಸ್ಪರಿಂಗ್ ಗ್ಯಾಲರಿಯೊಂದಿಗೆ ಪ್ರಸಿದ್ಧ ಸಮಾಧಿ."
+            },
+            "photo": "assets/images/Gol Gumbaz.jpg"
+          },
+          {
+            "name": {
+              "en": "Ibrahim Rauza",
+              "kn": "ಇಬ್ರಾಹಿಂ ರೌಜಾ"
+            },
+            "description": {
+              "en": "Beautiful mausoleum complex known as the 'Taj Mahal of the Deccan'.",
+              "kn": "'ದಕ್ಕನ್ ತಾಜ್ ಮಹಲ್' ಎಂದು ಕರೆಯಲ್ಪಡುವ ಸುಂದರ ಸಮಾಧಿ ಸಂಕೀರ್ಣ."
+            },
+            "photo": "assets/images/Ibrahim Rauza.jpg"
+          }
+        ],
+        "cultureFestivals": [
+          {
+            "name": {
+              "en": "Navroz Festival",
+              "kn": "ನವರೋಜ್ ಉತ್ಸವ"
+            },
+            "description": {
+              "en": "Cultural festival celebrating the Persian New Year and local traditions.",
+              "kn": "ಪರ್ಷಿಯನ್ ಹೊಸ ವರ್ಷ ಮತ್ತು ಸ್ಥಳೀಯ ಸಂಪ್ರದಾಯಗಳನ್ನು ಆಚರಿಸುವ ಸಾಂಸ್ಕೃತಿಕ ಉತ್ಸವ."
+            },
+            "photo": "assets/images/Navroz Festival.jpg"
+          }
+        ],
+        "food": [
+          {
+            "name": {
+              "en": "Vijayapura Biryani",
+              "kn": "ವಿಜಯಪುರ ಬಿರಿಯಾನಿ"
+            },
+            "description": {
+              "en": "Famous aromatic biryani with unique local spices and flavors.",
+              "kn": "ಅನನ್ಯ ಸ್ಥಳೀಯ ಮಸಾಲೆಗಳು ಮತ್ತು ರುಚಿಗಳೊಂದಿಗೆ ಪ್ರಸಿದ್ಧ ಸುಗಂಧಿತ ಬಿರಿಯಾನಿ."
+            },
+            "photo": "assets/images/Vijayapura Biryani.jpg"
+          }
+        ],
+        "notablePeople": [],
+        "agricultureEconomy": [
+          {
+            "name": {
+              "en": "Sugarcane and Grapes",
+              "kn": "ಕಬ್ಬು ಮತ್ತು ದ್ರಾಕ್ಷಿ"
+            },
+            "description": {
+              "en": "Major crops include sugarcane and grapes, with several wineries in the region.",
+              "kn": "ಪ್ರಮುಖ ಬೆಳೆಗಳು ಕಬ್ಬು ಮತ್ತು ದ್ರಾಕ್ಷಿ ಸೇರಿವೆ, ಪ್ರದೇಶದಲ್ಲಿ ಹಲವಾರು ವೈನರಿಗಳಿವೆ."
+            },
+            "photo": "assets/images/Sugarcane and Grapes.jpg"
+          }
+        ],
+        "industries": [
+          {
+            "name": {
+              "en": "Wine Industry",
+              "kn": "ವೈನ್ ಉದ್ಯಮ"
+            },
+            "description": {
+              "en": "Growing wine production industry.",
+              "kn": "ಬೆಳೆಯುತ್ತಿರುವ ವೈನ್ ಉತ್ಪಾದನಾ ಉದ್ಯಮ."
+            },
+            "photo": "assets/images/Wine Industry.jpg"
+          }
+        ],
+        "naturalSanctuaries": [],
+        "touristAttractions": [
+          {
+            "name": {
+              "en": "Gol Gumbaz",
+              "kn": "ಗೋಲ್ ಗುಂಬಜ್"
+            },
+            "description": {
+              "en": "Tomb of Mohammed Adil Shah with the world-famous whispering dome.",
+              "kn": "ವಿಶ್ವ-ಪ್ರಸಿದ್ಧ ವಿಸ್ಪರಿಂಗ್ ಗುಂಬಜ್ನೊಂದಿಗೆ ಮೊಹಮ್ಮದ್ ಆದಿಲ್ ಶಾಹನ ಸಮಾಧಿ."
+            },
+            "photo": "assets/images/Gol Gumbaz.jpg"
+          },
+          {
+            "name": {
+              "en": "Ibrahim Rauza",
+              "kn": "ಇಬ್ರಾಹಿಂ ರೌಜಾ"
+            },
+            "description": {
+              "en": "Called the 'Taj Mahal of Deccan', a beautiful tomb complex.",
+              "kn": "'ದಕ್ಕನ್ ತಾಜ್ ಮಹಲ್' ಎಂದು ಕರೆಯಲ್ಪಡುವ ಸುಂದರ ಸಮಾಧಿ ಸಂಕೀರ್ಣ."
+            },
+            "photo": "assets/images/Ibrahim Rauza.jpg"
+          },
+          {
+            "name": {
+              "en": "Jama Masjid",
+              "kn": "ಜಾಮಾ ಮಸೀದಿ"
+            },
+            "description": {
+              "en": "One of the largest and oldest mosques in Karnataka.",
+              "kn": "ಕರ್ನಾಟಕದ ಅತಿದೊಡ್ಡ ಮತ್ತು ಹಳೆಯ ಮಸೀದಿಗಳಲ್ಲಿ ಒಂದು."
+            },
+            "photo": "assets/images/Jama Masjid.jpg"
+          },
+          {
+            "name": {
+              "en": "Malik-e-Maidan Cannon",
+              "kn": "ಮಲಿಕ್-ಎ-ಮೈದಾನ್ ಕೇನನ್"
+            },
+            "description": {
+              "en": "Gigantic cannon, one of Asia's largest medieval guns.",
+              "kn": "ದೈತ್ಯಾಕಾರದ ಕೇನನ್, ಏಷ್ಯಾದ ಅತಿದೊಡ್ಡ ಮಧ್ಯಕಾಲೀನ ಬಂದೂಕುಗಳಲ್ಲಿ ಒಂದು."
+            },
+            "photo": "assets/images/Malik-e-Maidan Cannon.jpg"
+          },
+          {
+            "name": {
+              "en": "Barakaman",
+              "kn": "ಬರಕಾಮನ್"
+            },
+            "description": {
+              "en": "Unfinished tomb with striking symmetrical arches.",
+              "kn": "ನಾಟಕೀಯ ಸಮ್ಮಿತೀಯ ಕಮಾನುಗಳೊಂದಿಗೆ ಅಪೂರ್ಣ ಸಮಾಧಿ."
+            },
+            "photo": "assets/images/Barakaman.jpg"
+          },
+          {
+            "name": {
+              "en": "Upli Buruj",
+              "kn": "ಉಪ್ಪಲಿ ಬುರುಜ್"
+            },
+            "description": {
+              "en": "Historic watchtower offering a bird's-eye view of the city.",
+              "kn": "ನಗರದ ಪಕ್ಷಿಯ ನೋಟವನ್ನು ಒದಗಿಸುವ ಐತಿಹಾಸಿಕ ವಾಚ್‌ಟವರ್."
+            },
+            "photo": "assets/images/Upli Buruj.jpg"
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Uttara Kannada",
+          "kn": "ಉತ್ತರ ಕನ್ನಡ"
+        },
+        "mainPhoto": "assets/images/uttarkannada main.jpg",
+        "coordinates": {
+          "lat": 14.7909,
+          "lng": 74.1260
+        },
+        "geography": {
+          "en": "Uttara Kannada, also known as North Kannada, is a coastal district in Karnataka known for its beautiful beaches, dense forests, and the Western Ghats. The district covers approximately 10,291 square kilometers and features a tropical climate with high rainfall.",
+          "kn": "ಉತ್ತರ ಕನ್ನಡ, ನಾರ್ತ್ ಕನ್ನಡ ಎಂದೂ ಕರೆಯಲ್ಪಡುತ್ತದೆ, ಕರ್ನಾಟಕದ ಕರಾವಳಿ ಜಿಲ್ಲೆಯಾಗಿದೆ, ಅದರ ಸುಂದರ ಬೀಚ್ಗಳು, ದಟ್ಟ ಕಾಡುಗಳು ಮತ್ತು ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾಗಿದೆ. ಜಿಲ್ಲೆಯು ಸುಮಾರು 10,291 ಚದರ ಕಿಲೋಮೀಟರ್ ಪ್ರದೇಶವನ್ನು ಒಳಗೊಂಡಿದೆ ಮತ್ತು ಹೆಚ್ಚಿನ ಮಳೆಯೊಂದಿಗೆ ಉಷ್ಣವಲಯದ ಹವಾಮಾನವನ್ನು ಹೊಂದಿದೆ."
+        },
+        "historicalPlaces": [
+          {
+            "name": {
+              "en": "Mirjan Fort",
+              "kn": "ಮಿರ್ಜನ್ ಕೋಟೆ"
+            },
+            "description": {
+              "en": "Historic fort known for its role in the spice trade and pepper production.",
+              "kn": "ಮಸಾಲೆ ವ್ಯಾಪಾರ ಮತ್ತು ಮೆಣಸು ಉತ್ಪಾದನೆಯಲ್ಲಿ ತನ್ನ ಪಾತ್ರಕ್ಕೆ ಹೆಸರುವಾಸಿಯಾದ ಐತಿಹಾಸಿಕ ಕೋಟೆ."
+            },
+            "photo": "assets/images/Mirjan Fort.jpg"
+          }
+        ],
+        "cultureFestivals": [
+          {
+            "name": {
+              "en": "Karavali Utsav",
+              "kn": "ಕರಾವಳಿ ಉತ್ಸವ"
+            },
+            "description": {
+              "en": "Coastal festival celebrating the region's unique culture and traditions.",
+              "kn": "ಪ್ರದೇಶದ ಅನನ್ಯ ಸಂಸ್ಕೃತಿ ಮತ್ತು ಸಂಪ್ರದಾಯಗಳನ್ನು ಆಚರಿಸುವ ಕರಾವಳಿ ಉತ್ಸವ."
+            },
+            "photo": "https://images.unsplash.com/photo-1603574670812-d24560880210?w=400&h=300&fit=crop"
+          }
+        ],
+        "food": [
+          {
+            "name": {
+              "en": "Kane Fish Curry",
+              "kn": "ಕಾನೆ ಮೀನು ಕರಿ"
+            },
+            "description": {
+              "en": "Traditional coastal fish curry, a specialty of the region.",
+              "kn": "ಸಾಂಪ್ರದಾಯಿಕ ಕರಾವಳಿ ಮೀನು ಕರಿ, ಪ್ರದೇಶದ ವಿಶೇಷತೆ."
+            },
+            "photo": "assets/images/Kane Fish Curry.jpg"
+          },
+          {
+            "name": {
+              "en": "Neer Dosa",
+              "kn": "ನೀರು ದೋಸೆ"
+            },
+            "description": {
+              "en": "Light and fluffy rice crepes, a coastal delicacy.",
+              "kn": "ಹಗುರ ಮತ್ತು ಮೃದುವಾದ ಅಕ್ಕಿ ಕ್ರೆಪ್ಗಳು, ಕರಾವಳಿ ಪದಾರ್ಥ."
+            },
+            "photo": "assets/images/Neer Dosa.avif"
+          }
+        ],
+        "notablePeople": [
+          {
+            "name": {
+              "en": "Dr. Shivarama Karanth",
+              "kn": "ಡಾ. ಶಿವರಾಮ ಕಾರಂತ"
+            },
+            "description": {
+              "en": "Renowned Kannada writer, environmentalist, and Jnanpith awardee.",
+              "kn": "ಪ್ರಸಿದ್ಧ ಕನ್ನಡ ಲೇಖಕ, ಪರಿಸರವಾದಿ ಮತ್ತು ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ವಿಜೇತ."
+            }
+          }
+        ],
+        "agricultureEconomy": [
+          {
+            "name": {
+              "en": "Coconut and Areca Nut",
+              "kn": "ತೆಂಗು ಮತ್ತು ಅಡಿಕೆ"
+            },
+            "description": {
+              "en": "Coastal region known for coconut and areca nut plantations.",
+              "kn": "ತೆಂಗು ಮತ್ತು ಅಡಿಕೆ ತೋಟಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾದ ಕರಾವಳಿ ಪ್ರದೇಶ."
+            },
+            "photo": "https://images.unsplash.com/photo-1590736969955-71f1c30c8a0d?w=400&h=300&fit=crop"
+          }
+        ],
+        "industries": [
+          {
+            "name": {
+              "en": "Power Generation",
+              "kn": "ವಿದ್ಯುತ್ ಉತ್ಪಾದನೆ"
+            },
+            "description": {
+              "en": "Hydroelectric power projects in the Western Ghats.",
+              "kn": "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಲ್ಲಿ ಜಲವಿದ್ಯುತ್ ಶಕ್ತಿ ಯೋಜನೆಗಳು."
+            },
+            "photo": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=400&h=300&fit=crop"
+          }
+        ],
+        "naturalSanctuaries": [
+          {
+            "name": {
+              "en": "Dandeli Wildlife Sanctuary",
+              "kn": "ದಾಂಡೇಲಿ ವನ್ಯಜೀವಿ ಅಭಯಾರಣ್ಯ"
+            },
+            "description": {
+              "en": "Famous wildlife sanctuary known for tigers, elephants, and various bird species.",
+              "kn": "ಬೆಕ್ಕುಗಳು, ಆನೆಗಳು ಮತ್ತು ವಿವಿಧ ಪಕ್ಷಿ ಜಾತಿಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾದ ಪ್ರಸಿದ್ಧ ವನ್ಯಜೀವಿ ಅಭಯಾರಣ್ಯ."
+            },
+            "photo": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dandeli_Wildlife_Sanctuary.jpg"
+          },
+          {
+            "name": {
+              "en": "Anshi National Park",
+              "kn": "ಅಂಶಿ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ"
+            },
+            "description": {
+              "en": "National park part of the Western Ghats biodiversity hotspot.",
+              "kn": "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಜೀವವೈವಿಧ್ಯ ಹಾಟ್ಸ್ಪಾಟ್ನ ಭಾಗವಾದ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ."
+            },
+            "photo": "assets/images/Anshi National Park.jpg"
+          }
+        ],
+        "touristAttractions": [
+          {
+            "name": {
+              "en": "Jog Falls",
+              "kn": "ಜೋಗ್ ಜಲಪಾತ"
+            },
+            "description": {
+              "en": "India's second-highest plunge waterfall formed by the Sharavathi River.",
+              "kn": "ಶರಾವತಿ ನದಿಯಿಂದ ರೂಪುಗೊಂಡ ಭಾರತದ ಎರಡನೇ ಅತ್ಯಧಿಕ ಪ್ಲಂಜ್ ಜಲಪಾತ."
+            },
+            "photo": "assets/images/Jog Falls.jpg"
+          },
+          {
+            "name": {
+              "en": "Karwar Beach",
+              "kn": "ಕಾರವಾರ ಬೀಚ್"
+            },
+            "description": {
+              "en": "Pristine beach and naval hub; inspired Rabindranath Tagore's poetry.",
+              "kn": "ನಿಸರ್ಗದ ಬೀಚ್ ಮತ್ತು ನೌಕಾ ಕೇಂದ್ರ; ರವೀಂದ್ರನಾಥ ಟಾಗೋರ್‌ನ ಕವಿತೆಯನ್ನು ಪ್ರೇರೇಪಿಸಿದೆ."
+            },
+            "photo": "assets/images/Karwar Beach.jpg"
+          },
+          {
+            "name": {
+              "en": "Mirjan Fort",
+              "kn": "ಮಿರ್ಜನ್ ಕೋಟೆ"
+            },
+            "description": {
+              "en": "Laterite fort surrounded by lush greenery and a moat.",
+              "kn": "ಹಸಿರು ಸಸ್ಯಗಳು ಮತ್ತು ಕಂದಕದಿಂದ ಸುತ್ತುವರಿದ ಲ್ಯಾಟರೈಟ್ ಕೋಟೆ."
+            },
+            "photo": "assets/images/Mirjan Fort.jpg"
+          },
+          {
+            "name": {
+              "en": "Dandeli Wildlife Sanctuary",
+              "kn": "ದಾಂಡೇಲಿ ವನ್ಯಜೀವಿ ಅಭಯಾರಣ್ಯ"
+            },
+            "description": {
+              "en": "Adventure hub with river rafting, trekking, and wildlife safari.",
+              "kn": "ನದಿ ರಾಫ್ಟಿಂಗ್, ಟ್ರೆಕ್ಕಿಂಗ್ ಮತ್ತು ವನ್ಯಜೀವಿ ಸಫಾರಿ ಹೊಂದಿರುವ ಸಾಹಸ ಕೇಂದ್ರ."
+            },
+            "photo": "assets/images/Dandeli Wildlife Sanctuary.webp"
+          },
+          {
+            "name": {
+              "en": "Syntheri Rocks",
+              "kn": "ಸಿಂಥೇರಿ ಬಂಡೆಗಳು"
+            },
+            "description": {
+              "en": "Monolithic limestone rock formations carved by the Kalinadi River.",
+              "kn": "ಕಲಿನಾಡಿ ನದಿಯಿಂದ ಕೆತ್ತಲಾದ ಏಕಶಿಲೆಯ ಸುಣ್ಣದ ಬಂಡೆ ರಚನೆಗಳು."
+            },
+            "photo": "assets/images/Syntheri Rocks.jpg"
+          },
+          {
+            "name": {
+              "en": "Sirsi Marikamba Temple",
+              "kn": "ಸಿರಸಿ ಮಾರಿಕಾಂಬಾ ದೇವಾಲಯ"
+            },
+            "description": {
+              "en": "Famous temple known for its grand biennial festival.",
+              "kn": "ಅದರ ಭವ್ಯ ದ್ವೈವಾರ್ಷಿಕ ಉತ್ಸವಕ್ಕೆ ಹೆಸರುವಾಸಿಯಾದ ಪ್ರಸಿದ್ಧ ದೇವಾಲಯ."
+            },
+            "photo": "assets/images/Sirsi Marikamba Temple.jpg"
+          },
+          {
+            "name": {
+              "en": "Gokarna Beach & Mahabaleshwar Temple",
+              "kn": "ಗೋಕರ್ಣ ಬೀಚ್ ಮತ್ತು ಮಹಾಬಲೇಶ್ವರ ದೇವಾಲಯ"
+            },
+            "description": {
+              "en": "Spiritual coastal town blending religion and relaxation.",
+              "kn": "ಧರ್ಮ ಮತ್ತು ವಿಶ್ರಾಂತಿಯನ್ನು ಮಿಶ್ರಣ ಮಾಡುವ ಆಧ್ಯಾತ್ಮಿಕ ಕರಾವಳಿ ನಗರ."
+            },
+            "photo": "assets/images/Gokarna Beach & Mahabaleshwar Temple.webp"
+          },
+          {
+            "name": {
+              "en": "Unchalli Waterfalls",
+              "kn": "ಉಂಚಳ್ಳಿ ಜಲಪಾತ"
+            },
+            "description": {
+              "en": "Beautiful waterfall located near Sirsi, also known as Lushington Falls.",
+              "kn": "ಸಿರಸಿಯ ಬಳಿ ನೆಲೆಗೊಂಡಿರುವ ಸುಂದರ ಜಲಪಾತ, ಲುಷಿಂಗ್ಟನ್ ಜಲಪಾತ ಎಂದೂ ಕರೆಯಲ್ಪಡುತ್ತದೆ."
+            },
+            "photo": "assets/images/Unchalli Waterfalls.jpg"
+          },
+          {
+            "name": {
+              "en": "Yana Caves",
+              "kn": "ಯಾನ ಗುಹೆಗಳು"
+            },
+            "description": {
+              "en": "Unique limestone rock formations and caves near Kumta, a geological wonder.",
+              "kn": "ಕುಮಟಾದ ಬಳಿ ಅನನ್ಯ ಸುಣ್ಣದ ಬಂಡೆ ರಚನೆಗಳು ಮತ್ತು ಗುಹೆಗಳು, ಭೂವಿಜ್ಞಾನದ ಅದ್ಭುತ."
+            },
+            "photo": "assets/images/Yana Caves.webp"
+          },
+          {
+            "name": {
+              "en": "Magod Waterfalls",
+              "kn": "ಮಗೋಡ್ ಜಲಪಾತ"
+            },
+            "description": {
+              "en": "Scenic waterfalls near Yellapur, formed by the Bedti River.",
+              "kn": "ಯಲ್ಲಾಪುರದ ಬಳಿ ಬೆಡ್ಟಿ ನದಿಯಿಂದ ರೂಪುಗೊಂಡ ಸುಂದರ ಜಲಪಾತಗಳು."
+            },
+            "photo": "assets/images/Magod Waterfalls.jpg"
+          }
+        ],
+        "folkDances": [
+          {
+            "name": {
+              "en": "Siddi Dhamal",
+              "kn": "ಸಿದ್ಧಿ ಧಮಾಲ"
+            },
+            "photo": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=400&h=300&fit=crop"
+          },
+          {
+            "name": {
+              "en": "Suggi Kunita",
+              "kn": "ಸುಗ್ಗಿ ಕುಣಿತ"
+            },
+            "photo": "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=400&h=300&fit=crop"
+          },
+          {
+            "name": {
+              "en": "Kolata",
+              "kn": "ಕೊಲಾಟ"
+            },
+            "photo": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&h=300&fit=crop"
+          }
+        ],
+        "notablePeople": [
+          {
+            "name": {
+              "en": "Dr. Shivarama Karanth",
+              "kn": "ಡಾ. ಶಿವರಾಮ ಕಾರಂತ"
+            },
+            "description": {
+              "en": "Renowned Kannada writer, environmentalist, and Jnanpith awardee.",
+              "kn": "ಪ್ರಸಿದ್ಧ ಕನ್ನಡ ಲೇಖಕ, ಪರಿಸರವಾದಿ ಮತ್ತು ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ವಿಜೇತ."
+            }
+          }
+        ],
+        "naturalSanctuaries": [
+          {
+            "name": {
+              "en": "Attiveri Bird Sanctuary",
+              "kn": "ಅಟ್ಟಿವೇರಿ ಪಕ್ಷಿ ಅಭಯಾರಣ್ಯ"
+            },
+            "description": {
+              "en": "Bird sanctuary shared with Haveri District, home to various migratory and resident birds.",
+              "kn": "ಹಾವೇರಿ ಜಿಲ್ಲೆಯೊಂದಿಗೆ ಹಂಚಿಕೊಂಡ ಪಕ್ಷಿ ಅಭಯಾರಣ್ಯ, ವಿವಿಧ ವಲಸೆ ಮತ್ತು ನಿವಾಸಿ ಪಕ್ಷಿಗಳ ಆವಾಸಸ್ಥಾನ."
+            },
+            "photo": "https://images.unsplash.com/photo-1444927714506-8492d94b5ba0?w=400&h=300&fit=crop"
+          }
+        ]
+      }
+    ]
+  }
+}
+
